@@ -1,4 +1,4 @@
-# Midori
+# Midori Documentation
 
 Midori je osobná AI spoločníčka, ktorá žije na mojom počítači a na domácom serveri.
 Rozpráva sa so mnou hlasom, cez web aj cez Discord, pamätá si, čo je o mne dôležité,
